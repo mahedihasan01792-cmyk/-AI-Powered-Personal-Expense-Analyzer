@@ -486,17 +486,3 @@ print("\nPersonal Expense Analyzer Completed Successfully!")
 #             "expense_report.csv",
 #             "text/csv"
 #         )
-
-!streamlit run app.py & npx localtunnel --port 8501
-
-!streamlit run app.py --server.port 8501 > /content/log.txt 2>&1 &
-
-!npx --yes localtunnel --port 8501
-
-!wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
-
-!dpkg -i cloudflared-linux-amd64.deb
-
-!streamlit run app.py --server.port 8501 --server.address 0.0.0.0 > /content/log.txt 2>&1 &
-
-!cloudflared tunnel --url http://localhost:8501
