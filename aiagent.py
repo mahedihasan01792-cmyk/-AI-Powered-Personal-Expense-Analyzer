@@ -363,7 +363,6 @@ files.download("expense_analysis_report.txt")
 
 print("\nPersonal Expense Analyzer Completed Successfully!")
 
-!pip install -q streamlit pandas numpy matplotlib
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
