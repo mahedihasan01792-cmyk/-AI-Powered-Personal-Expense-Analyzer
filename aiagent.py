@@ -12,7 +12,6 @@ Original file is located at
 # Complete Google Colab Project - No API Key Required
 # ============================================================
 
-!pip install -q pandas numpy scikit-learn matplotlib
 
 import pandas as pd
 import numpy as np
